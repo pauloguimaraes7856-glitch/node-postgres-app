@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "commonjs",
+        "strict": true,
+        "esModuleInterop": true
+    }
+
+// ===============================
+  // TS CONFIG EXPLANATION (memo)
+  //
+  // target ES2020 :
+  // → Convertit TypeScript vers un JavaScript moderne compatible Node récent.
+  //
+  // module CommonJS :
+  // → Format d'import/export utilisé par Node.js.
+  //
+  // strict true :
+  // → Active la vérification stricte des types (moins d'erreurs et bugs).
+  //
+  // esModuleInterop true :
+  // → Permet d'importer les librairies Node simplement
+  //   ex: import express from "express"
+  //
+  // Ce fichier sert globalement à dire à TypeScript :
+  // comment compiler mon code TS en JS
+  // et quelles règles appliquer.
+  // ===============================
+}
+
